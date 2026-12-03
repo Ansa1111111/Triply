@@ -22,15 +22,15 @@ Travelers who want to organize their trips, discover destinations, find and comp
 
 Classes
 
-Class	What it is responsible for
-User	Stores user information, account details, preferences and planned trips.
-Destination	Stores destination information, location and available attractions.
-TripPlanner	Creates, organizes and manages the user’s travel plans.
-Trip	Stores trip details, destination, dates, budget and selected bookings.
-Booking	Records reservations for flights, accommodation, restaurants and activities, including payment information.
-BookableService	Defines the common information and operations of bookable travel services.
-Transportation	Manages transportation options, including flights, prices and availability.
-Accommodation	Manages accommodation options, including hotels and Airbnb stays, prices and availability.
+Class |What it is responsible for
+User :Stores user information, account details, preferences and planned trips.
+Destination	:Stores destination information, location and available attractions.
+TripPlanner	 :Creates, organizes and manages the user’s travel plans.
+Trip: Stores trip details, destination, dates, budget and selected bookings.
+Booking	:Records reservations for flights, accommodation, restaurants and activities, including payment information.
+BookableService	:Defines the common information and operations of bookable travel services.
+Transportation	:Manages transportation options, including flights, prices and availability.
+Accommodation	:Manages accommodation options, including hotels and Airbnb stays, prices and availability.
 
 Relationships
 
