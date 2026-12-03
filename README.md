@@ -3,9 +3,10 @@ Triply is a travel-planning platform that helps users discover destinations, fin
 Project card
 
 Team:
+
 Name | GitHub username |
-|Ansa Faslia|Ansa1111111|
-|Gilda Vërçani  | Gilda27  |
+Ansa Faslia | Ansa1111111 
+Gilda Vërçani|Gilda27  |
 
 https://github.com/Ansa1111111/Triply
 
