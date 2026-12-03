@@ -24,7 +24,7 @@ Travelers who want to organize their trips, discover destinations, find and comp
 
 Classes
 
-Class	What it is responsible for
+Class What it is responsible for
 User	Stores user information, account details, preferences and planned trips
 Destination	Stores destination information, location and available attractions
 TripPlanner	Creates, organizes and manages the user’s travel plans
@@ -44,7 +44,7 @@ Relationships
 
 Menu
 
-At least four actions:
+
 
 1. Discover destinations and view available travel services.
 2. Create a trip and select a destination and travel dates.
@@ -55,11 +55,9 @@ At least four actions:
 
 Sprint 2
 
-What the finished program will do that this version does not:
-
 The second version will include improved availability checking, more detailed trip itineraries, advanced budget comparisons, saved payment methods, booking management and a graphical user interface instead of the console menu.
 
-Who builds what first
+Who builds what first:
 
 Ansa: User, Destination, Trip, TripPlanner and the trip creation and management functionality
 Gilda: Booking, BookableService, Transportation, Accommodation and the booking, payment and budget comparison functionality
