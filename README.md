@@ -1,42 +1,92 @@
- Triply – Go Beyond
+# Triply – Go Beyond
 
-Project Overview
+Java console application for planning a trip and booking travel services.
 
-Triply is a Java application that allows users to discover destinations, plan trips, compare travel options, manage their budgets, and book flights, hotels, restaurants, and activities in one place.
+Team: Ansa1111111 and gildav27.
 
-Team Members
+## Sprint 1
+View a sample trip, list hotel and flight prices, add bookings and calculate the total. Budget management, restaurants, activities and payments are future features.
 
-Name	GitHub Username
-Ansa Faslia	Ansa1111111
-Gilda Vërçani	gildav27
+## Run
+Use JDK 11 or newer. In Eclipse, import the source folder into a Java project and run triply.Main as a Java Application. Alternatively, from the repository root:
+```sh
+javac -d bin src/triply/*.java
+java -cp bin triply.Main
+```
 
-Main Features
+## Menu
+1. Book service
+2. View trip
+3. View services
+4. Total cost
+0. Exit
 
-* Discover travel destinations.
-* Create and manage trips.
-* Book flights and transportation.
-* Find and book hotels and accommodation.
-* Discover restaurants and activities.
-* Manage and divide travel budgets.
-* Compare options based on available budgets.
-* Manage bookings and payment methods.
+## Class diagram
+```mermaid
+classDiagram
+User "1" --> "0..*" Trip
+Trip "0..*" --> "1" Destination
+Trip "1" --> "0..*" Booking
+Booking "0..*" --> "1" BookableService
+BookableService <|-- Accommodation
+BookableService <|-- Transportation
+BookableService --> ServiceType
+TripPlanner ..> User
+TripPlanner ..> Trip
+TripPlanner ..> Destination
+TripPlanner ..> Booking
+Main ..> Console
+Console ..> TripPlanner
+class User {
+-userId: String
+-name: String
+-email: String
+-trips: List
+}
+class Trip {
+-tripCode: String
+-durationDays: int
+-bookings: List
+}
+class Destination {
+-destinationCode: String
+-city: String
+-country: String
+-description: String
+}
+class Booking {
+-bookingCode: String
+-price: double
+-status: String
+-reservationDetails: String
+}
+class BookableService {
+<<abstract>>
+-serviceCode: String
+-name: String
+-basePrice: double
+-available: boolean
++calculatePrice() double
+}
+class Accommodation {
+-location: String
+-nights: int
+}
+class Transportation {
+-departure: String
+-arrival: String
+-distanceKm: double
+}
+class ServiceType {
+<<enumeration>>
+FLIGHT
+HOTEL
+AIRBNB
+RESTAURANT
+SIGHTSEEING
+ACTIVITY
+}
+```
 
-Main Classes
-
-* User: Manages user information.
-* TripPlanner: Organizes and creates trips.
-* Trip: Stores trip details.
-* Destination: Stores destination information.
-* Budget: Manages and divides the travel budget.
-* Booking: Manages reservations.
-* Transportation: Handles flights and transport.
-* Accommodation: Handles hotels and lodging.
-* Restaurant: Manages restaurant reservations.
-* Activity: Handles activities and sightseeing.
-* Payment: Manages payment methods.
-
-Technologies
-
-* Java
-* Object-Oriented Programming (OOP)
-* Git & GitHub
+## AI usage
+ChatGPT assisted with Java code, console design, repository integration and documentation. Team members are responsible for reviewing, testing and explaining the implementation.
