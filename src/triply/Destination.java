@@ -1,4 +1,3 @@
-
 package triply;
 
 public class Destination {
@@ -48,6 +47,16 @@ public class Destination {
     public String getDescription() {
         return description;
     }
-}
+    @Override
+    public boolean equals(Object obj) {
+        if (this == obj) return true;
+        if (!(obj instanceof Destination)) return false;
+        Destination other = (Destination) obj;
+        return destinationCode.equals(other.destinationCode);
+    }
 
-   
+    @Override
+    public int hashCode() {
+        return destinationCode.hashCode();
+    }
+}
